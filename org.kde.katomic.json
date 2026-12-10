@@ -29,8 +29,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkdegames-26.08.3.tar.xz",
-                    "sha256": "a543fe657621366b4cd9da7cba56a1844f66f8c9cc9fb616f08f0c5513f33d1a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkdegames-26.12.0.tar.xz",
+                    "sha256": "2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -46,8 +46,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/katomic-26.08.3.tar.xz",
-                    "sha256": "88383961526121fd1a53548f253ff3e9ac759d18a8ada12590cf113046e1d8b5",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/katomic-26.12.0.tar.xz",
+                    "sha256": "3bc102cdc4f9825e3433af82845ef36a12f93bd3e3164f331917a0693e10f52d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
